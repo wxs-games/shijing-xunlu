@@ -34,7 +34,7 @@ public static class BuildEntry
         string workspace = Directory.GetParent(projectRoot).FullName;
         string dir = Path.Combine(workspace, "Builds");
         Directory.CreateDirectory(dir);
-        return Path.Combine(dir, "ZeldaLike_batch.apk");
+        return Path.Combine(dir, "ShijingXunlu_batch.apk");
     }
 
     public static void BuildAndroid()

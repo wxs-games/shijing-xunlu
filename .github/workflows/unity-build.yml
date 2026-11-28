@@ -150,7 +150,7 @@ jobs:
       - name: 上传 APK 产物
         uses: actions/upload-artifact@v4
         with:
-          name: zeldalike-apk
+          name: shijing-xunlu-apk
           # BuildScript.ResolveBuildPath 用 Path.Combine(Application.dataPath, "../Builds")，
           # dataPath 是 <工程根>/Assets，所以产物落在工程根下的 Builds/，不是仓库根。
           path: Builds/*.apk
