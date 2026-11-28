@@ -25,7 +25,7 @@ public static class MobileSetup
 {
     // ===== 与身份相关的常量：接入时只改这里 =====
     public const string CompanyName = "StarEcoStudio";
-    public const string ProductName = "石径寻路";
+    public const string ProductName = "ShijingXunlu";
     /// <summary>Android 包名 / iOS Bundle ID。至少两段，形如 com.公司.应用。</summary>
     public const string PackageName = "com.stareco.zeldalike";
     /// <summary>出包目录（工程同级的 Builds/，已由 .gitignore 排除）。</summary>

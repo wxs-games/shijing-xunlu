@@ -47,7 +47,7 @@ public class QuestObjective
 /// 接取/完成的额外条件通过 conditionId 引用 DialogManager 的条件注册表
 /// （Func<bool> 委托字典），与对话选项的 conditionId 是同一套机制。
 /// </summary>
-[CreateAssetMenu(fileName = "NewQuest", menuName = "石径寻路/Quest")]
+[CreateAssetMenu(fileName = "NewQuest", menuName = "ShijingXunlu/Quest")]
 public class QuestSO : ScriptableObject
 {
     [Header("基础信息")]

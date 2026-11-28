@@ -12,7 +12,7 @@ using UnityEngine;
 /// 由编辑器菜单 Tools/Setup/Build Game Database 扫描工程自动生成内容，
 /// 新增 SO 资产后重跑一次菜单即可。
 /// </summary>
-[CreateAssetMenu(fileName = "GameDatabase", menuName = "石径寻路/Game Database")]
+[CreateAssetMenu(fileName = "GameDatabase", menuName = "ShijingXunlu/Game Database")]
 public class GameDatabase : ScriptableObject
 {
     public List<ItemSO> items = new List<ItemSO>();
