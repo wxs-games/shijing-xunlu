@@ -1,14 +1,14 @@
-# ZeldaLike · 2D 俯视角动作 RPG
+# 石径寻路 · 俯视角动作冒险 Demo
 
-一款基于 Unity 的类塞尔达 2D 动作 RPG：探索地图、近战/远程战斗、升级点天赋、拾取道具、与商人交易、接取任务。玩法逻辑全部手写 C#，未使用第三方游戏框架；现已支持 **Android 触屏操作**并出包。
+使用 Unity 开发的 2D 俯视角动作冒险 Demo，包含地图探索、近战与弓箭攻击、道具拾取、背包及商店交互。当前定位为玩法原型，提供 Android 演示安装包。
 
 ## 下载
 
-最新 Android 安装包见 [Releases](https://github.com/wxs-games/zelda-like/releases)：
+最新 Android 安装包见 [Releases](https://github.com/wxs-games/shijing-xunlu/releases)：
 
 | 版本 | 文件 | 大小 |
 |---|---|---|
-| v1.0.0（versionCode 20） | `ZeldaLike_v1.0.0_release.apk` | 40.3 MB |
+| v1.0.0（versionCode 20） | `ShijingXunlu_v1.0.0_release.apk` | 40.3 MB |
 
 > 小米 / MIUI 若提示 `INSTALL_FAILED_USER_RESTRICTED`，改用
 > `adb push app.apk /data/local/tmp/app.apk` + `adb shell pm install -r -t /data/local/tmp/app.apk`。
